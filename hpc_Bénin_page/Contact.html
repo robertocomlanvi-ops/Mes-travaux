@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts - HPC INFORMATIQUE</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="Contact.css">
+    <script src="bootstrap.bundle.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+     <header class="shadow-sm box-header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a class="navbar-brand fw-bold" href="#"><img src="logo_69x68.png" alt=""></a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav mb-2 link-nav">
+                        <li class="nav-item">
+                          <a class="nav-link active" href="Accueil.html">Accueil</a>
+                        </li>
+          
+                        <li class="nav-item">
+                          <a class="nav-link active" href="Boutique.html">La Boutique</a>
+                        </li>
+          
+                        <li class="nav-item">
+                          <a class="nav-link active" href="Marques.html">Les Marques</a>
+                        </li>
+          
+                        <li class="nav-item">
+                          <a class="nav-link active" href="Services.html">Nos services</a>
+                        </li>
+          
+                        <li class="nav-item">
+                          <a class="nav-link active" href="Contact.html">Contacts</a>
+                        </li>
+                      </ul>
+                </div>
+                <div class="search-container">
+                  <button class="search-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseWidthExample" aria-expanded="false" aria-controls="collapseWidthExample">
+                    <img src="recherche_logo.webp" alt="" class="img-rch">
+                  </button>
+                  <div class="collapse collapse-horizontal" id="collapseWidthExample">
+                    <div class="card card-body">
+                      <input type="text" class="form-control" placeholder="Rechercher...">
+                    </div>
+                  </div>
+                </div>
+                <div class="btn-inscription">
+                  <button type="button" class="btn btn-secondary btn-sm fw-bold">Connexion</button>
+                  <button type="button" class="btn btn-primary btn-sm fw-bold">Inscription</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section>
+        <div class="container_contact">
+            <h1 class="text-center mt-5 fw-bold" style="color: blue; font-size: 45px;">
+                CONTACTS
+            </h1>
+
+            <div class="row ctn_info">
+                <div class="col-md-6 contact-info">
+                    <p><i class="fa fa-map-marker" style="color:blue;"> </i> 2054 Boulevard St Michel Cotonou, BENIN</p>
+                    <p><i class="fa fa-phone" style="color:blue;"> </i> +229 67485151 / +229 99887766</p>
+                    <p><i class="fa fa-envelope" style="color:blue;"> </i> info@hpcbenin.com</p>
+                    <p><i class="fa fa-clock" style="color:blue;"> </i> Livraison dans les meilleures délais</p>
+
+                    <div class="map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.851090012187!2d2.3123519!3d6.4131735!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1024a956973581a1%3A0xa4a5492c8d305a0a!2sJADEL%20GROUPE%20CONSULT!5e0!3m2!1sfr!2scg!4v1772710416068!5m2!1sfr!2scg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <h2 class="fw-bold">Envoyez-nous un message</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label"><strong>Nom</strong></label>
+                            <input type="text" class="form-control" id="name" placeholder="Nom complet">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label"><strong>Email</strong></label>
+                            <input type="email" class="form-control" id="email" placeholder="Votre email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="number" class="form-label"><strong>Numéro de téléphone</strong></label>
+                            <input type="tel" class="form-control" id="number" placeholder="Votre numéro de téléphone">
+                        </div>
+
+                        <div class="mb-3">
+                                <label for="objet" class="form-label"><strong>Objet</strong></label>
+                                <input type="text" class="form-control" id="objet" placeholder="Objet du message">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="message" class="form-label"><strong>Message</strong></label>
+                            <textarea class="form-control" id="message" rows="5" placeholder="Votre message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn_contact">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p class="text-center">Copyright © 2022 - <a class="link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#"><b style="color: red;">H</b> <b style="color: blue;">PC</b></a> - Tous droits réservés | Politique de confidentialité | Mentions légales | Design by Waouh Monde</p>
+        </footer>
+
+    </section>
+</body>
+</html>

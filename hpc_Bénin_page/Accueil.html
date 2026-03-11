@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAVISCON Informatique</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="Accueil.css">
+    <script src="bootstrap.bundle.js"></script>
+</head>
+<body>
+    <section>
+        <!-- use a custom class instead of overriding Bootstrap's .container -->
+        <div class="my-container row">
+            <div class="col-4 colonne1">
+                <!-- initial src matches first image in the array -->
+                <img id="img1" src="acc_img1" alt="">
+                <a class="navbar-brand fw-bold logo" href="#"><img src="logo_69x68.png" alt=""></a>
+                <br>
+                <button type="button" class="btn fw-bold"><a href="Boutique.html">La Boutique</a></button>
+            </div>
+
+            <div class="col-4 colonne2">
+                <img id="img2" src="acc_img6" alt="">
+                <br>
+                <button type="button" class="btn fw-bold"><a href="Marques.html">Les Marques</a></button>
+            </div>
+
+            <div class="col-4 colonne3">
+                <img id="img3" src="acc_img11" alt="">
+                <br>
+                <button type="button" class="btn fw-bold"><a href="Services.html">Nos Services</a></button>
+            </div>
+
+            <script>
+                // arrays with the actual filenames (no extension present on disk)
+                let img1 = [
+                    "acc_img1",
+                    "acc_img2",
+                    "acc_img3",
+                    "acc_img4",
+                    "acc_img5",
+                ];
+
+                let img2 = [
+                    "acc_img6",
+                    "acc_img7",
+                    "acc_img8",
+                    "acc_img9",
+                    "acc_img11",
+                ];
+
+                let img3 = [
+                    "acc_img12",
+                    "acc_img13",
+                    "acc_img14",
+                    "acc_img15",
+                    "acc_img16",
+                ];
+
+                let i = 0;
+                // setInterval(function(){
+                //     // use the same variable names as declared above
+                //     document.getElementById("img1").src = img1[i];
+                //     document.getElementById("img2").src = img2[i];
+                //     document.getElementById("img3").src = img3[i];
+
+                //     i++;
+                //     if(i >= img1.length){
+                //         i = 0;
+                //     }
+                // },5000);
+                setInterval(function() {
+                    img1[i] = img1[i].toString();
+                    img2[i] = img2[i].toString();
+                    img3[i] = img3[i].toString();
+
+                    document.getElementById("img1").src = img1[i];
+                    document.getElementById("img2").src = img2[i];
+                    document.getElementById("img3").src = img3[i];
+
+                    i++;
+
+                    if (i == 5) {
+                        i = 0;
+                    }
+                }, 5000);
+            </script>
+        </div>
+    </section>
+</body>
+</html>
