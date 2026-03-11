@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique - Gaviscon</title>
+    <link rel="stylesheet" href="Boutique.css">
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <script src="bootstrap.bundle.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="shadow-sm sticky-top box-header bodynav">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a class="navbar-brand fw-bold" href="#"><img src="logo.jpeg" alt=""></a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav mb-2 link-nav">
+                        <li class="nav-item">
+                          <a class="nav-link active" href="Accueil.html">Accueil</a>
+                        </li>
+          
+                        <li class="nav-item">
+                          <a class="nav-link active" href="Boutique.html">La Boutique</a>
+                        </li>
+          
+                        <li class="nav-item">
+                          <a class="nav-link active" href="Marques.html">Les Marques</a>
+                        </li>
+          
+                        <li class="nav-item">
+                          <a class="nav-link active" href="Services.html">Nos services</a>
+                        </li>
+          
+                        <li class="nav-item">
+                          <a class="nav-link active" href="Contact.html">Contacts</a>
+                        </li>
+                      </ul>
+                </div>
+                <div class="search-container">
+                    <button class="search-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseWidthExample" aria-expanded="false" aria-controls="collapseWidthExample">
+                        <img src="recherche_logo.webp" alt="" class="img-rch">
+                    </button>
+                    <div class="collapse collapse-horizontal" id="collapseWidthExample">
+                        <div class="card card-body">
+                          <input type="text" class="form-control" placeholder="Rechercher...">
+                        </div>
+                    </div>
+                    <div class="btn-inscription">
+                      <button type="button" class="btn btn-secondary btn-sm fw-bold">Connexion</button>
+                      <button type="button" class="btn btn-primary btn-sm fw-bold">Inscription</button>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="marques_ctn">
+
+        <style>
+            .marquee-container {
+                overflow: hidden;
+                white-space: nowrap;
+                background: #0d6efd;
+                color: white;
+                padding: 10px 0;
+            }
+
+            .marquee-text {
+                display: inline-block;
+                padding-left: 100%;
+                animation: scrollText 12s linear infinite;
+            }
+
+            @keyframes scrollText {
+                from {
+                    transform: translateX(0);
+                }
+                to {
+                    transform: translateX(-100%);
+                }
+            }
+        </style>
+
+
+        <div class="marquee-container">
+            <div class="marquee-text">
+                🚀 Bienvenue sur Gaviscon Technologie - Formation, Développement Web, Trading & Business en ligne !
+            </div>
+        </div>
+    </div>
+
+    <div class="table-hed"></div>
+    <div class="row container-all">
+        <div class="col-5" style="width: 35%; height: 20%;">
+            <div class="sidebar-item search-form">
+                <form role="search">
+                    <div class="form-group">
+                        <input type="text" placeholder="Tapez votre recherche ici ... " required>
+                            <button type="submit">
+                                <i class="fa fa-search"></i>
+                            </button>
+                        <input type="hidden" name="post_type" value="product">
+                    </div>
+                </form>
+            </div>
+
+            <div class="cat-title text-center">
+                <h3 class="fw-bold">Catégories De Produits</h3>
+            </div>
+
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        Les Nouveautés  
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span> 
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        PC Portables
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        PC Bureau
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        Serveurs & Systèmes
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        Écrans
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        Imprimantes
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        Écrans, Toner & Papier
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        Réseaux
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        Accessoires
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        Stockage
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        Électronique
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        Caméras
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        Vidéo Projecteurs
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        Visio Conférence
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+                <li class="list-group-item">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary d-flex justify-content-between align-items-center">
+                        Logiciels
+                        <span class="badge text-bg-primary rounded-pill"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="col-7 category_img">
+            <div class="title-img-cat">
+                <h2 class="fw-bold">Les Nouveautés</h2>
+            </div>
+
+            <div class="ctn_img">
+                <div class="">
+                    <img src="image5.jpg.jpg" alt="" class="img-fluid">
+                </div>
+                <div class="">
+                    <img src="image6.jpg.jpg" alt="" class="img-fluid">
+                </div>
+                <div class="">
+                    <img src="image7.jpg.jpg" alt="" class="img-fluid">
+                </div>
+                <div class="">
+                    <img src="image8.jpg.jpg" alt="" class="img-fluid">
+                </div>
+                <div class="">
+                    <img src="image9.jpg.png" alt="" class="img-fluid">
+                </div>
+                <div class="">
+                    <img src="image10.jpg.jpg" alt="" class="img-fluid">
+                </div>
+                <div class="">
+                    <img src="image11.jpg.webp" alt="" class="img-fluid">
+                </div>
+                <div class="">
+                    <img src="image12.jpg.jpg" alt="" class="img-fluid">
+                </div>
+                <div class="">
+                    <img src="image13.jpg.png" alt="" class="img-fluid">
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
